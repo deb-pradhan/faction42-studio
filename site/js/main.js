@@ -185,7 +185,22 @@
     });
 
     // Flywheel arc draw
-    gsap.to('#fwArc', { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: '#flywheel', start: 'top 80%', end: 'bottom 40%', scrub: 1 } });
+    // Flywheel reel: playhead advances stage by stage while in view
+    (() => {
+      const arc = $('#fwArc'), C = 2 * Math.PI * 214;
+      const frames = $$('.fw-frame'), labels = $$('.reel__label');
+      let i = 0, timer = null;
+      const set = (k) => {
+        i = k;
+        arc.style.strokeDasharray = (C * (k + 1) / 4) + ' ' + C;
+        frames.forEach((f) => f.classList.toggle('is-on', +f.dataset.i === k));
+        labels.forEach((l) => l.classList.toggle('is-on', +l.dataset.i === k));
+      };
+      const start = () => { if (timer) return; set(i); timer = setInterval(() => set((i + 1) % 4), 2600); };
+      const stop = () => { clearInterval(timer); timer = null; };
+      labels.forEach((l) => l.addEventListener('mouseenter', () => { stop(); set(+l.dataset.i); }));
+      ScrollTrigger.create({ trigger: '#flywheel', start: 'top 85%', end: 'bottom 10%', onToggle: (st) => (st.isActive ? start() : stop()) });
+    })();
 
     // Nav theme over dark sections
     const nav = $('#nav');
@@ -291,9 +306,9 @@
     wI = i;
     worldBgs.forEach((b, j) => b.classList.toggle('off', j !== i));
     worldBtns.forEach((b, j) => b.classList.toggle('on', j === i));
-    const m = $('#world .mascot');
-    if (window.F42Mascot && m) m.innerHTML = F42Mascot.svg(['run', 'shoot', 'action', 'clap'][i]);
-    if (hasGsap) gsap.fromTo('#world .mascot', { scale: 0.85, y: 20 }, { scale: 1, y: 0, duration: 0.7, ease: 'back.out(2.4)' });
+    const bg = worldBgs[i] && worldBgs[i].querySelector('video');
+    if (bg) { if (!bg.src && bg.dataset.src) { bg.poster = bg.dataset.poster || ''; bg.src = bg.dataset.src; } bg.currentTime = 0; bg.play().catch(() => {}); }
+    if (hasGsap) gsap.fromTo(worldBgs[i], { scale: 1.06 }, { scale: 1, duration: 1.2, ease: 'expo.out' });
   };
   const wAuto = () => { clearInterval(wTimer); wTimer = setInterval(() => setW((wI + 1) % worldBgs.length), 2600); };
   worldBtns.forEach((b, i) => b.addEventListener('click', () => { setW(i); wAuto(); }));

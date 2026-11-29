@@ -11,3 +11,11 @@ k3i2v.mp4  <-  https://fal.ai/models/fal-ai/kling-video/v3/pro/image-to-video  (
 gemini.mp4  <-  https://fal.ai/models/google/gemini-omni-flash/v1.2/text-to-video  (https://v3b.fal.media/files/b/0ab147ac/lUl5oukwISBKnZ4a9P1na_91a8875fb34641f68bfa8ad23ed5ab5f.mp4)
 alligator1.mp4  <-  https://fal.ai/models/blackforestlabs/flux-3-max/text-to-video  (https://v3b.fal.media/files/b/0aad95e5/Yk8T8_MXiLBhuphmPfeqR_alligator.mp4)
 whale.mp4  <-  https://fal.ai/models/fal-ai/veo3.1/lite  (https://v3b.fal.media/files/b/0a94683f/r4vLtNmFDi_qpglfEX_q9_0a7258527ac84509a0997639765f5c79.mp4)
+r_vidu4b.mp4  <-  https://fal.ai/models/fal-ai/vidu/q4/reference-to-video  (https://v3b.fal.media/files/b/0aad49cd/UR5ZXXebG_8K-CNPgTMIm_output.mp4)
+r_pixc1.mp4  <-  https://fal.ai/models/fal-ai/pixverse/c1/reference-to-video  (https://v3b.fal.media/files/b/0a959c26/7o6Emjg6ElaotJWxYzBl4_output.mp4)
+r_horse.mp4  <-  https://fal.ai/models/alibaba/happy-horse/v1.1/reference-to-video  (https://v3b.fal.media/files/b/0a9f3a7b/dCPmgZZFTeE_FaOXiv_d__179TS4kD.mp4)
+r_seed2.mp4  <-  https://fal.ai/models/bytedance/seedance-2.0/reference-to-video  (https://v3b.fal.media/files/b/0a9971d4/VMcsqDpXJqPIkvX2gVN4__video.mp4)
+t_klingav.mp4  <-  https://fal.ai/models/fal-ai/kling-video/ai-avatar/v2/pro  (https://v3.fal.media/files/penguin/ln3x7H1p1jL0Pwo7675NI_output.mp4)
+t_sync1.mp4  <-  https://fal.ai/models/fal-ai/sync-lipsync/v3  (https://v3.fal.media/files/tiger/IugLCDJRIoGqvqTa-EJTr_3wg74vCqyNuQ-IiBd77MM_output.mp4)
+t_h3lip.mp4  <-  https://fal.ai/models/minimax/h3-max/lip-sync/image-to-video  (https://v3b.fal.media/files/b/0aaad59a/8V3KVxEXsffkg0Jf_jCpm_dubbed.mp4)
+look1-3.jpg  <-  stills from r_pixc1.mp4
