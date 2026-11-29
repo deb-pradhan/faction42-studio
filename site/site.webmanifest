@@ -1,0 +1,13 @@
+{
+  "name": "Faction42 Studio",
+  "short_name": "Faction42",
+  "description": "AI film studio run by filmmakers. Human vision. Machine scale.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
