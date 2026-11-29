@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faction 42 — Human vision. Machine scale.</title>
+<meta name="description" content="Faction 42 is an AI film studio run by filmmakers. Brand films that look like cinema, ship at machine speed and get seen.">
+<meta name="theme-color" content="#0b0a09">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+<!-- ============ FILM LEADER PRELOADER ============ -->
+<div class="leader" id="leader" aria-hidden="true">
+  <div class="leader__inner">
+    <span class="leader__mark" data-logo="mark"></span>
+    <span class="leader__word" data-logo="h"></span>
+  </div>
+  <div class="leader__meta mono"><span><i class="rec-dot"></i> REC</span><span id="leaderTc">00:00:00:00</span></div>
+  <div class="leader__bar"><i id="leaderBar"></i></div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span>PLAY</span></div>
+
+<div class="hud-tc mono" aria-hidden="true">
+  <i class="rec"></i><span>TC</span><b id="tc">00:00:00:00</b><span id="tcScene">SC 01</span>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="logo" aria-label="Faction 42 home">
+    <span data-logo="h"></span>
+  </a>
+  <button class="nav__menu-btn" id="menuOpen" aria-expanded="false" aria-controls="menu">
+    <span class="dots4"><i></i><i></i><i></i><i></i></span> Menu
+  </button>
+  <a href="#contact" class="nav__cta" data-magnetic>
+    <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+    <span class="t">Book a call</span>
+  </a>
+</header>
+
+<nav class="menu" id="menu" aria-label="Main">
+  <button class="menu__close" id="menuClose"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 5l14 14M19 5L5 19"/></svg> Close</button>
+  <ul class="menu__links">
+    <li><a href="#work"><small>01</small>The work</a></li>
+    <li><a href="#services"><small>02</small>What we shoot</a></li>
+    <li><a href="#process"><small>03</small>How it works</a></li>
+    <li><a href="#why"><small>04</small>Why Faction42</a></li>
+    <li><a href="#start"><small>05</small>How to start</a></li>
+    <li><a href="#greenlight"><small>06</small>42 Greenlight</a></li>
+    <li><a href="#contact"><small>07</small>Roll camera</a></li>
+  </ul>
+  <div class="menu__side">
+    <div class="menu__frame" style="position:relative"><div data-scene="desert" data-video="media/props/k4a" data-hud="SC 01 · TK 03"></div></div>
+    <p>An AI film studio run by filmmakers. Directors, cinematographers, ex-Alibaba AI engineers and growth marketers under one roof.</p>
+    <a class="btn btn--amber" href="#contact"><span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Start a film</a>
+  </div>
+</nav>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" data-scene-name="SC 01 — OPENING">
+  <div class="wrap">
+    <span class="tag" data-hero-in><i class="dot"></i>AI film studio · Brand films · Pitch films</span>
+    <h1 class="display h-xl hero__title" aria-label="Human vision. Machine scale.">
+      <span class="line"><span>Human visi<svg class="aperture" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="currentColor"/><polygon points="50,33 64.7,41.5 64.7,58.5 50,67 35.3,58.5 35.3,41.5" fill="#D3141F"/><g stroke="#f2ece1" stroke-width="3.2" stroke-linecap="round"><line x1="50" y1="33" x2="93" y2="41"/><line x1="50" y1="33" x2="93" y2="41" transform="rotate(60 50 50)"/><line x1="50" y1="33" x2="93" y2="41" transform="rotate(120 50 50)"/><line x1="50" y1="33" x2="93" y2="41" transform="rotate(180 50 50)"/><line x1="50" y1="33" x2="93" y2="41" transform="rotate(240 50 50)"/><line x1="50" y1="33" x2="93" y2="41" transform="rotate(300 50 50)"/></g><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4"/></svg>n.</span></span>
+      <span class="line"><span>Machine <span class="pill-word" id="heroPill">scale.</span></span></span>
+    </h1>
+    <p class="hero__sub" data-hero-in>Faction 42 is an AI film studio run by filmmakers. We direct brand films that look like cinema, ship at machine speed and actually get seen.</p>
+    <div class="hero__ctas" data-hero-in>
+      <a class="btn" href="#contact" data-magnetic><span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Start a film</a>
+      <a class="btn btn--ghost" href="#services" data-magnetic>See what we shoot</a>
+    </div>
+  </div>
+
+  <div class="reels" id="reels">
+    <article class="reel" data-cursor="Play" data-yt="sKrqzmibpU0">
+      <div data-scene="desert" data-hud="none"></div>
+      <video class="vid" data-src="media/sKrqzmibpU0.mp4" poster="media/sKrqzmibpU0.jpg" muted loop playsinline></video>
+      <div class="frame-hud"><div class="corners"></div><div class="tl"><i class="rec-dot"></i><span class="mono">REC</span></div><div class="tr"><span class="mono">PRODUCT CONCEPT</span></div></div>
+      <div class="reel__meta"><span class="who"><span class="av">42</span>Roadster concept</span><span class="mono">4.2M views</span></div>
+    </article>
+    <article class="reel" data-cursor="Play" data-yt="MWAflQYotik">
+      <div data-scene="rain" data-hud="none"></div>
+      <video class="vid" data-src="media/MWAflQYotik.mp4" poster="media/MWAflQYotik.jpg" muted loop playsinline></video>
+      <div class="frame-hud"><div class="corners"></div><div class="tl"><i class="rec-dot"></i><span class="mono">REC</span></div><div class="tr"><span class="mono">AI COMEDY</span></div></div>
+      <div class="reel__meta"><span class="who"><span class="av">42</span>Kitchen chaos</span><span class="mono">3.6M views</span></div>
+    </article>
+    <article class="reel reel--card">
+      <div>
+        <span class="mono">One crew · three crafts</span>
+        <div class="big" style="margin-top:10px">Real<br>directors.<br>Real reach.</div>
+      </div>
+      <div class="crew">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="#0b0a09" stroke-width="2"><path d="M3 8h13v10H3zM16 11l5-3v10l-5-3"/></svg>Directors &amp; DPs<small>STORY</small></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="#0b0a09" stroke-width="2"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg>Ex-Alibaba AI engineers<small>PIPELINE</small></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="#0b0a09" stroke-width="2"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>Hype-agency marketers<small>REACH</small></div>
+      </div>
+    </article>
+    <article class="reel" data-cursor="Play" data-yt="hlN7-0aEM2c">
+      <div data-scene="product" data-hud="none"></div>
+      <video class="vid" data-src="media/hlN7-0aEM2c.mp4" poster="media/hlN7-0aEM2c.jpg" muted loop playsinline></video>
+      <div class="frame-hud"><div class="corners"></div><div class="tl"><i class="rec-dot"></i><span class="mono">REC</span></div><div class="tr"><span class="mono">BRAND FILM</span></div></div>
+      <div class="reel__meta"><span class="who"><span class="av">42</span>Nothing was filmed</span><span class="mono">100% AI</span></div>
+    </article>
+    <article class="reel" data-cursor="Play" data-yt="EzTcepw9Jr8">
+      <div data-scene="blinds" data-hud="none"></div>
+      <video class="vid" data-src="media/EzTcepw9Jr8.mp4" poster="media/EzTcepw9Jr8.jpg" muted loop playsinline></video>
+      <div class="frame-hud"><div class="corners"></div><div class="tl"><i class="rec-dot"></i><span class="mono">REC</span></div><div class="tr"><span class="mono">TRIBUTE SHORT</span></div></div>
+      <div class="reel__meta"><span class="who"><span class="av">42</span>Ruled the turf</span><span class="mono">2.5M views</span></div>
+    </article>
+  </div>
+
+  <div class="platforms">
+    <p>Your audience is on every screen. Every film gets cut for each one.</p>
+    <div class="marquee">
+      <div class="marquee__track" id="platformTrack">
+        <span class="chip"><span class="sico sico--instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span>Instagram Reels<span class="ratio">9:16</span></span>
+        <span class="chip"><span class="sico sico--tiktok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span>TikTok<span class="ratio">9:16</span></span>
+        <span class="chip"><span class="sico sico--youtube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>YouTube<span class="ratio">16:9 · Shorts</span></span>
+        <span class="chip"><span class="sico sico--linkedin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>LinkedIn<span class="ratio">1:1</span></span>
+        <span class="chip"><span class="sico sico--x"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></span>X<span class="ratio">16:9</span></span>
+        <span class="chip"><span class="sico sico--facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span>Facebook<span class="ratio">4:5</span></span>
+        <span class="chip"><span class="sico sico--snapchat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.225-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.063-.052-.15-.055-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z"/></svg></span>Snapchat<span class="ratio">9:16</span></span>
+        <span class="chip"><span class="sico sico--threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></span>Threads<span class="ratio">4:5</span></span>
+        <span class="chip"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="13" rx="2"/><path d="M8 21h8"/></svg></span>Connected TV<span class="ratio">16:9</span></span>
+        <span class="chip"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M12 16v5M8 21h8"/></svg></span>Out-of-home<span class="ratio">48:14</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAIN ============ -->
+<section class="pain" data-scene-name="SC 02 — THE PROBLEM">
+  <div class="wrap pain__inner">
+    <span class="tag">Sound familiar?</span>
+    <div class="pain__text" id="painText">
+      <p>AI video got cheap. <span class="hl--ink hl">Attention</span> didn't. Most of what's out there <span class="strike">looks like a prompt</span>, and your audience scrolls <span class="emoji-frame"><span data-scene="rain" data-video="media/props/detective" data-hud="none"></span></span> right past it.</p>
+      <p>You paid for <span class="hl">a video file</span> and nothing happened after delivery.</p>
+      <p>Your mascot gets <span class="hl">a new face</span> every time someone hits regenerate.</p>
+      <p>Your competitors ship <span class="hl hl--amber">thirty cuts</span> a month. You're still waiting on one.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MISSION ============ -->
+<section class="mission" data-scene-name="SC 03 — THE METHOD">
+  <div class="wrap mission__grid">
+    <div class="mission__frames" id="missionFrames">
+      <div class="f f1 letterbox"><div data-scene="rain" data-video="media/props/detective" data-hud="SC 12 · TK 02"></div></div>
+      <div class="f f2"><div data-scene="product" data-video="media/props/seed25us" data-hud="PACKSHOT · 4:5"></div></div>
+      <span class="sticker" style="left:4%;bottom:18%"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0b0a09" stroke-width="2.6"><path d="M5 12l5 5 9-10"/></svg></span>Directed, not prompted</span>
+      <span class="sticker" style="right:6%;top:6%"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0b0a09" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Machine-speed delivery</span>
+    </div>
+    <div class="mission__copy">
+      <span class="tag">Our method</span>
+      <h2 class="display h-md" data-split>We direct.<br>The machines shoot.<br>You get <span class="pill-word p-yellow">seen.</span></h2>
+      <p class="lede" data-reveal>AI is our camera, not our author. Real directors set the story, the frame and the performance. Our own pipelines keep every character and product consistent from shot to shot. Then our marketers make sure the film earns attention after it ships.</p>
+      <a class="btn" href="#process" data-magnetic><span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>See how we work</a>
+      <div class="stats3" data-reveal>
+        <div><b><span data-count="120">0</span><em>s</em></b><span>Hero films up to two minutes, plus every cutdown</span></div>
+        <div><b><span data-count="4">0</span><em>wk</em></b><span>Max. from brief to launch day on a Launch Sprint</span></div>
+        <div><b><span data-count="1">0</span><em>×</em></b><span>Train your world once. Reuse it in every film.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE WORK ============ -->
+<section class="work" id="work" data-theme="dark" data-scene-name="SC 04 — THE WORK">
+  <div class="wrap">
+    <div class="work__head">
+      <div>
+        <span class="tag tag--dark"><i class="dot"></i>Now showing</span>
+        <h2 class="display h-lg" style="margin-top:20px" data-split>The work<br>speaks in <span class="pill-word p-blue">frames.</span></h2>
+      </div>
+      <p class="lede">Concept films, brand spots and shorts made in-house by the Faction 42 crew. Tap any frame to watch it with sound.</p>
+    </div>
+
+    <div class="feature" data-yt="-9g-saoACjM" data-cursor="Play" tabindex="0" role="button" aria-label="Play CM Sir Prologue">
+      <video class="vid" data-src="media/-9g-saoACjM.mp4" poster="media/-9g-saoACjM.jpg" muted loop playsinline></video>
+      <div class="feature__shade"></div>
+      <div class="frame-hud"><div class="corners"></div><div class="tl"><i class="rec-dot"></i><span class="mono">Featured film</span></div><div class="tr"><span class="mono">2.39 : 1 · 24 FPS</span></div></div>
+      <div class="feature__copy">
+        <span class="mono amber">AI movie concept · Prologue · 2:32</span>
+        <h3 class="display">CM Sir — Prologue</h3>
+        <div class="feature__meta"><span class="play-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span>Watch the film</span><span class="mono" style="opacity:.6">5.7K views · Concept tribute, unofficial</span></div>
+      </div>
+    </div>
+
+    <div class="films" id="films">
+      <article class="film" data-yt="NmvnpSz9D2E" data-cursor="Play" tabindex="0" role="button"><video class="vid" data-src="media/NmvnpSz9D2E.mp4" poster="media/NmvnpSz9D2E.jpg" muted loop playsinline></video><div class="film__info"><span class="mono">Prologue · 3:25</span><b>Thani Oruvan 2</b><small>13K views · Concept</small></div></article>
+      <article class="film" data-yt="nnkclCaXxPM" data-cursor="Play" tabindex="0" role="button"><video class="vid" data-src="media/nnkclCaXxPM.mp4" poster="media/nnkclCaXxPM.jpg" muted loop playsinline></video><div class="film__info"><span class="mono">Action short · 2:09</span><b>Love and War</b><small>1K views · Tribute</small></div></article>
+      <article class="film" data-yt="KeO7TH18je8" data-cursor="Play" tabindex="0" role="button"><video class="vid" data-src="media/KeO7TH18je8.mp4" poster="media/KeO7TH18je8.jpg" muted loop playsinline></video><div class="film__info"><span class="mono">World teaser · 1:33</span><b>Arasan</b><small>Promo concept</small></div></article>
+      <article class="film" data-yt="67bX-Cj2Qdk" data-cursor="Play" tabindex="0" role="button"><video class="vid" data-src="media/67bX-Cj2Qdk.mp4" poster="media/67bX-Cj2Qdk.jpg" muted loop playsinline></video><div class="film__info"><span class="mono">Transformation · 1:32</span><b>The Avatar</b><small>Cinematic concept</small></div></article>
+      <article class="film" data-yt="F2xuC8F98zg" data-cursor="Play" tabindex="0" role="button"><video class="vid" data-src="media/F2xuC8F98zg.mp4" poster="media/F2xuC8F98zg.jpg" muted loop playsinline></video><div class="film__info"><span class="mono">Original short · 0:51</span><b>One Umbrella</b><small>Ten tiny disasters</small></div></article>
+      <article class="film" data-yt="O8rBeI24af4" data-cursor="Play" tabindex="0" role="button"><video class="vid" data-src="media/O8rBeI24af4.mp4" poster="media/O8rBeI24af4.jpg" muted loop playsinline></video><div class="film__info"><span class="mono">Spec ad · 0:09</span><b>The Watch Ad</b><small>A luxury spot, no product shoot</small></div></article>
+    </div>
+
+    <div class="brandspots">
+      <div class="brandspots__copy">
+        <span class="tag tag--dark">For brands</span>
+        <h3 class="display h-md" style="margin:20px 0 18px" data-split>No camera.<br>No studio.<br>No <span class="pill-word p-green">sample.</span></h3>
+        <p class="lede">Product films built entirely in our pipeline. No physical sample shipped, no set booked, no crew flown in. Just direction.</p>
+      </div>
+      <div class="shorts3">
+        <article class="short" data-yt="hlN7-0aEM2c" data-cursor="Play" tabindex="0" role="button"><video class="vid" data-src="media/hlN7-0aEM2c.mp4" poster="media/hlN7-0aEM2c.jpg" muted loop playsinline></video><div class="short__meta"><b>Nothing in this ad was filmed</b><span class="mono">4.5K views</span></div></article>
+        <article class="short" data-yt="sKrqzmibpU0" data-cursor="Play" tabindex="0" role="button"><video class="vid" data-src="media/sKrqzmibpU0.mp4" poster="media/sKrqzmibpU0.jpg" muted loop playsinline></video><div class="short__meta"><b>Roadster thruster concept</b><span class="mono amber">4.2M views</span></div></article>
+        <article class="short" data-yt="LLHUucpK3ig" data-cursor="Play" tabindex="0" role="button"><video class="vid" data-src="media/LLHUucpK3ig.mp4" poster="media/LLHUucpK3ig.jpg" muted loop playsinline></video><div class="short__meta"><b>No camera. No studio.</b><span class="mono">4.9K views</span></div></article>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reach -->
+  <div class="reach">
+    <div class="wrap">
+      <div class="reach__grid">
+        <div class="reach__big">
+          <span class="mono amber">Reach, on our own channel</span>
+          <b><span data-count="17">0</span>M+</b>
+          <p>views on YouTube alone, before a single ad dollar. Our marketers run Faction 42 like a client.</p>
+        </div>
+        <div class="reach__stats">
+          <div><b><span data-count="4.2" data-dec="1">0</span>M</b><span>Top short: a product concept</span></div>
+          <div><b><span data-count="5">0</span></b><span>Shorts past 2M views</span></div>
+          <div><b><span data-count="11">0</span>K</b><span>YouTube subscribers</span></div>
+          <div><b><span data-count="35">0</span>+</b><span>Films and shorts released</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="marquee reach__strip">
+      <div class="marquee__track" id="viralTrack">
+        <article class="vshort" data-yt="MWAflQYotik" data-cursor="Play"><video class="vid" data-src="media/MWAflQYotik.mp4" poster="media/MWAflQYotik.jpg" muted loop playsinline></video><span class="views">3.6M</span></article>
+        <article class="vshort" data-yt="Cp2xd0bJn9g" data-cursor="Play"><video class="vid" data-src="media/Cp2xd0bJn9g.mp4" poster="media/Cp2xd0bJn9g.jpg" muted loop playsinline></video><span class="views">2.9M</span></article>
+        <article class="vshort" data-yt="EzTcepw9Jr8" data-cursor="Play"><video class="vid" data-src="media/EzTcepw9Jr8.mp4" poster="media/EzTcepw9Jr8.jpg" muted loop playsinline></video><span class="views">2.5M</span></article>
+        <article class="vshort" data-yt="rjBDvRTCLUE" data-cursor="Play"><video class="vid" data-src="media/rjBDvRTCLUE.mp4" poster="media/rjBDvRTCLUE.jpg" muted loop playsinline></video><span class="views">2.3M</span></article>
+        <article class="vshort" data-yt="nZhJjepTJoY" data-cursor="Play"><video class="vid" data-src="media/nZhJjepTJoY.mp4" poster="media/nZhJjepTJoY.jpg" muted loop playsinline></video><span class="views">765K</span></article>
+        <article class="vshort" data-yt="JfbFUfp32F4" data-cursor="Play"><video class="vid" data-src="media/JfbFUfp32F4.mp4" poster="media/JfbFUfp32F4.jpg" muted loop playsinline></video><span class="views">390K</span></article>
+        <article class="vshort" data-yt="FE1gJGhgJDM" data-cursor="Play"><video class="vid" data-src="media/FE1gJGhgJDM.mp4" poster="media/FE1gJGhgJDM.jpg" muted loop playsinline></video><span class="views">348K</span></article>
+        <article class="vshort" data-yt="kmVitiDxqy4" data-cursor="Play"><video class="vid" data-src="media/kmVitiDxqy4.mp4" poster="media/kmVitiDxqy4.jpg" muted loop playsinline></video><span class="views">297K</span></article>
+        <article class="vshort" data-yt="KAmhBMUEA1Y" data-cursor="Play"><video class="vid" data-src="media/KAmhBMUEA1Y.mp4" poster="media/KAmhBMUEA1Y.jpg" muted loop playsinline></video><span class="views">21K</span></article>
+      </div>
+    </div>
+    <p class="wrap reach__note mono">Fan and concept films featuring public figures are unofficial, fictional tributes, labelled as AI on release. Brand work uses only consented likenesses.</p>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services" data-scene-name="SC 05 — WHAT WE SHOOT">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">What we shoot for brands</span>
+      <h2 class="display h-lg" data-split>You're buying attention,<br>not a video file.</h2>
+      <p class="lede">Every package is built around the visibility it creates. Five ways in, from one launch film to a world your brand lives in.</p>
+    </div>
+
+    <div class="stack" id="stack">
+      <!-- 1 HERO FILM -->
+      <article class="svc">
+        <div class="svc__left">
+          <div class="svc__num"><span class="mono">Package 01</span><span class="svc__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h13v10H3zM16 11l5-3v10l-5-3"/></svg></span></div>
+          <h3>Hero Film</h3>
+          <p>Your launch film, brand story or campaign ad, directed like cinema. Then we cut it for every screen your customers use, so one shoot fills the whole feed.</p>
+          <div class="svc__chips"><span>Launch film or brand story</span><span>Cutdowns for every platform</span><span>Cinematic finish</span></div>
+          <div class="svc__foot">
+            <div class="svc__stat"><b>30–120s</b><span>Hero cut, plus every format</span></div>
+            <span class="svc__billing">Per project</span>
+          </div>
+        </div>
+        <div class="svc__visual" data-cursor="Cut">
+          <div class="ar-demo" id="arDemo">
+            <span class="ar-demo__label mono">Same film. Every screen.</span>
+            <div class="ar-demo__frame" id="arFrame" data-r="16:9"><div data-scene="desert" data-video="media/props/k3i2v" data-hud="HERO · MASTER"></div></div>
+            <div class="ar-demo__tabs" role="tablist">
+              <button class="on" data-r="16:9">16:9</button><button data-r="9:16">9:16</button><button data-r="1:1">1:1</button><button data-r="4:5">4:5</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 VISIBILITY RETAINER -->
+      <article class="svc">
+        <div class="svc__left">
+          <div class="svc__num"><span class="mono">Package 02</span><span class="svc__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span></div>
+          <h3>Visibility<br>Retainer</h3>
+          <p>A monthly content plan with a fixed number of short-form films, hook variants for each, a posting strategy and a report that tells you what's working.</p>
+          <div class="svc__chips"><span>Monthly content plan</span><span>Hook variants</span><span>Posting strategy</span><span>Monthly report</span></div>
+          <div class="svc__foot">
+            <div class="svc__stat"><b><span data-count="3">0</span>&nbsp;mo</b><span>Minimum. Billed monthly in advance.</span></div>
+            <span class="svc__billing">Monthly retainer</span>
+          </div>
+        </div>
+        <div class="svc__visual">
+          <div class="cal">
+            <div class="cal__head"><span class="mono">Content plan · Month 01</span><span class="mono amber">● 12 films scheduled</span></div>
+            <div>
+              <div class="cal__grid" id="calGrid"></div>
+              <div class="hooks" style="margin-top:16px">
+                <span class="mono" style="color:rgba(242,236,225,.5)">Hook test · Film 07</span>
+                <div class="hook"><span>Hook A</span><span class="bar"><i style="--w:86%"></i></span><span class="mono amber">Winner</span></div>
+                <div class="hook"><span>Hook B</span><span class="bar lose"><i style="--w:52%"></i></span><span class="mono">—</span></div>
+                <div class="hook"><span>Hook C</span><span class="bar lose"><i style="--w:34%"></i></span><span class="mono">—</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 BRAND WORLD -->
+      <article class="svc">
+        <div class="svc__left">
+          <div class="svc__num"><span class="mono">Package 03</span><span class="svc__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span></div>
+          <h3>Brand World</h3>
+          <p>A custom character, mascot, spokesperson or visual universe. We train it once into our pipeline, and it shows up on-model in every film after that. Try it: change the set, keep the star.</p>
+          <div class="svc__chips"><span>Custom character or mascot</span><span>Trained once</span><span>Reused in every film</span></div>
+          <div class="svc__foot">
+            <div class="svc__stat"><b>Train once</b><span>Then reuse is included in your retainer</span></div>
+            <span class="svc__billing">Build fee</span>
+          </div>
+        </div>
+        <div class="svc__visual" data-cursor="Switch">
+          <div class="world" id="world">
+            <div class="world__bg"><video class="vid" data-src="media/props/alligator1.mp4" poster="media/props/alligator1.jpg" muted loop playsinline></video></div>
+            <div class="world__bg off"><video class="vid" data-src="media/props/whale.mp4" poster="media/props/whale.jpg" muted loop playsinline></video></div>
+            <div class="world__bg off"><video class="vid" data-src="media/props/k3i2v.mp4" poster="media/props/k3i2v.jpg" muted loop playsinline></video></div>
+            <div class="world__bg off"><video class="vid" data-src="media/props/alligator2.mp4" poster="media/props/alligator2.jpg" muted loop playsinline></video></div>
+            <div class="world__id mono">Character: <b>KAAKA</b> · v1.0 locked</div>
+            <div class="world__floor"></div><div data-mascot data-pose="run" class="mascot"></div>
+            <div class="world__tabs">
+              <button class="on" data-w="0">Forest</button><button data-w="1">Ocean</button><button data-w="2">Epic</button><button data-w="3">Western</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 FOUNDER STUDIO -->
+      <article class="svc">
+        <div class="svc__left">
+          <div class="svc__num"><span class="mono">Package 04</span><span class="svc__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span></div>
+          <h3>Founder<br>Studio</h3>
+          <p>Your own AI-assisted series for LinkedIn, X and YouTube. Built with your written consent and your likeness, so you show up every week without living on set.</p>
+          <div class="svc__chips"><span>Weekly founder series</span><span>Written likeness consent</span><span>LinkedIn · X · YouTube</span></div>
+          <div class="svc__foot">
+            <div class="svc__stat"><b><span data-count="3">0</span> feeds</b><span>One founder voice, everywhere</span></div>
+            <span class="svc__billing">Monthly</span>
+          </div>
+        </div>
+        <div class="svc__visual">
+          <div class="founder-v">
+            <div class="post"><div data-scene="blinds" data-video="media/props/gemini" data-hud="none"></div><div class="bar"><span class="sico sico--linkedin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>EP 04</div><div class="cap">Why we <em>killed</em> our best product</div></div>
+            <div class="post"><div data-scene="product" data-video="media/props/seed25us" data-hud="none"></div><div class="bar"><span class="sico sico--x"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></span>EP 05</div><div class="cap">The <em>$0</em> launch playbook</div></div>
+            <div class="post"><div data-scene="desert" data-video="media/props/potter" data-hud="none"></div><div class="bar"><span class="sico sico--youtube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>EP 06</div><div class="cap">Year one, <em>uncut</em></div></div>
+            <div class="consent"><span class="ok"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><path d="M5 12l5 5 9-10"/></svg></span>Likeness consent on file</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 LAUNCH SPRINT -->
+      <article class="svc">
+        <div class="svc__left">
+          <div class="svc__num"><span class="mono">Package 05</span><span class="svc__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span></div>
+          <h3>Launch Sprint</h3>
+          <p>A two-to-four-week burst for launch day: a hero film, social cutdowns, paid ad variants and a launch-day push run by our marketers. The easiest way to start with us.</p>
+          <div class="svc__chips"><span>Hero film</span><span>Social cutdowns</span><span>Paid ad variants</span><span>Launch-day push</span></div>
+          <div class="svc__foot">
+            <div class="svc__stat"><b>2–4 wk</b><span>Brief to launch day</span></div>
+            <span class="svc__billing">Fixed package</span>
+          </div>
+        </div>
+        <div class="svc__visual">
+          <div class="sprint">
+            <div class="sprint__weeks mono"><div>Week 1</div><div>Week 2</div><div>Week 3</div><div>Week 4</div></div>
+            <div class="sprint__rows">
+              <div class="sprint__row"><span>Script &amp; board</span><span class="sprint__track"><i class="alt" style="--l:0%;--w:22%">Treatment</i></span></div>
+              <div class="sprint__row"><span>Hero film</span><span class="sprint__track"><i style="--l:14%;--w:42%">Shoot + cut</i></span></div>
+              <div class="sprint__row"><span>Social cutdowns</span><span class="sprint__track"><i class="alt" style="--l:46%;--w:28%">9:16 · 1:1 · 4:5</i></span></div>
+              <div class="sprint__row"><span>Ad variants</span><span class="sprint__track"><i style="--l:56%;--w:26%">Hooks A/B/C</i></span></div>
+              <div class="sprint__row"><span>Launch push</span><span class="sprint__track"><i class="ghost" style="--l:78%;--w:22%">Go live</i></span></div>
+            </div>
+            <div class="sprint__launch"><span class="mono">Launch day</span><b>Premiere ●</b></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process" id="process" data-scene-name="SC 06 — THE SHOOT">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:0">
+      <span class="tag">How it works</span>
+      <h2 class="display h-lg" data-split>From brief to premiere<br>in four <span class="pill-word p-pink">cuts.</span></h2>
+    </div>
+    <div class="steps" id="steps">
+      <div class="step">
+        <span class="step__no">CUT 01</span>
+        <div class="step__ui">
+          <div class="ui-row"><span class="st done"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><path d="M5 12l5 5 9-10"/></svg></span><div>Brief breakdown<small>Audience, offer, hook</small></div></div>
+          <div class="ui-row"><span class="st run"></span><div>Treatment &amp; script<small>Writing now…</small></div></div>
+          <div class="ui-row"><span class="st next"></span><div>Storyboard<small>Up next</small></div></div>
+        </div>
+        <h4>Story first</h4>
+        <p>A director breaks down your brief, writes the treatment and boards every shot before anything is generated.</p>
+      </div>
+      <div class="step">
+        <span class="step__no">CUT 02</span>
+        <div class="step__ui">
+          <div class="char-sheet">
+            <div><span data-mascot-mini="0"></span><small>ACTION</small></div>
+            <div><span data-mascot-mini="1"></span><small>ROLLING</small></div>
+            <div><span data-mascot-mini="2"></span><small>RUN</small></div>
+          </div>
+          <div class="lock"><span>CHARACTER SHEET</span><span>● LOCKED</span></div>
+        </div>
+        <h4>Build the world</h4>
+        <p>Our engineers train your characters, products and style into a custom pipeline, so nothing drifts between shots.</p>
+      </div>
+      <div class="step">
+        <span class="step__no">CUT 03</span>
+        <div class="step__ui">
+          <div class="approve">
+            <div class="approve__frame"><div data-scene="rain" data-video="media/props/station" data-hud="SC 04 · TK 07"></div></div>
+            <div class="approve__btns"><span>Notes</span><span class="yes">Approve cut ✓</span></div>
+          </div>
+        </div>
+        <h4>Direct &amp; shoot</h4>
+        <p>Directors and DPs shoot with the machines. You review cuts and approve, with revision rounds agreed up front.</p>
+      </div>
+      <div class="step">
+        <span class="step__no">CUT 04</span>
+        <div class="step__ui">
+          <div class="variants">
+            <div class="variant win"><span class="k">A</span><div>"Wait for the pour…"<div class="bar"><i style="--w:88%"></i></div></div><span class="mono">▲</span></div>
+            <div class="variant"><span class="k">B</span><div>"Day 1 vs day 30"<div class="bar"><i style="--w:54%"></i></div></div><span class="mono">—</span></div>
+            <div class="variant"><span class="k">C</span><div>"Nobody tells you…"<div class="bar"><i style="--w:38%"></i></div></div><span class="mono">—</span></div>
+          </div>
+        </div>
+        <h4>Premiere &amp; scale</h4>
+        <p>Our marketers cut hooks, test variants, run distribution and report on reach. We scale whatever wins.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY (dark) ============ -->
+<section class="why" id="why" data-theme="dark" data-scene-name="SC 07 — WHY US">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag tag--dark">Why Faction 42</span>
+      <h2 class="display h-lg" data-split>Not a prompt shop.<br>Not a content mill.</h2>
+      <p class="lede" style="margin-left:auto;margin-right:auto">Generating video is getting cheap for everyone. What stays scarce is the ability to direct, to keep a story and its characters consistent, and to get the work seen. That's what we sell.</p>
+    </div>
+    <div class="compare" data-reveal>
+      <div class="compare__col compare__col--q">
+        <h5>What matters</h5>
+        <ul><li>The look</li><li>Consistency</li><li>After delivery</li><li>Pricing</li><li>Revisions</li><li>Rights &amp; trust</li></ul>
+      </div>
+      <div class="compare__col compare__col--them">
+        <h5>Typical AI studios</h5>
+        <ul>
+          <li>Generic. Looks like a prompt.</li>
+          <li>Rented tools. Characters drift shot to shot.</li>
+          <li>A video file, then silence.</li>
+          <li>Billed by the generated second.</li>
+          <li>Endless, or one round then extra fees.</li>
+          <li>Vague licensing. No disclosure.</li>
+        </ul>
+      </div>
+      <div class="compare__col compare__col--us">
+        <h5><span class="logo"><span data-logo="h"></span></span></h5>
+        <ul>
+          <li>Story, framing, performance and a cinematic finish.</li>
+          <li>Custom pipelines keep characters and products on-model.</li>
+          <li>Hooks, variants, distribution and a reach report.</li>
+          <li>Fixed, named packages priced on value and craft.</li>
+          <li>Clear revision rounds written into every package.</li>
+          <li>Written likeness consent, clear output licensing, AI disclosed by default.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="crew-sec">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="tag tag--dark">The crew</span>
+        <h2 class="display h-md" data-split>Three crafts. <span class="serif amber">One</span> crew.</h2>
+      </div>
+      <div class="crew-grid">
+        <div class="crew-card" data-reveal>
+          <span class="ghost-no">01</span>
+          <span class="crew-card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h18v10H3zM3 10l3-6 4 1-3 5M10 5l4 1-3 4M14 6l4 1-3 3"/></svg></span>
+          <span class="mono k">A director's confidence</span>
+          <h4>Directors &amp; cinematographers</h4>
+          <p>The people who decide what the camera sees. Story, framing and performance, finished like cinema.</p>
+          <div class="gives"><span>Story</span><span>Framing</span><span>Performance</span><span>Grade</span></div>
+        </div>
+        <div class="crew-card" data-reveal>
+          <span class="ghost-no">02</span>
+          <span class="crew-card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6M14 4l-4 16"/></svg></span>
+          <span class="mono k">An engineer's precision</span>
+          <h4>Ex-Alibaba AI engineers</h4>
+          <p>Custom, multi-model pipelines we own. Consistent characters and products, speed, and quality that repeats.</p>
+          <div class="gives"><span>Custom pipelines</span><span>Consistency</span><span>Speed</span><span>No vendor lock</span></div>
+        </div>
+        <div class="crew-card" data-reveal>
+          <span class="ghost-no">03</span>
+          <span class="crew-card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span>
+          <span class="mono k">A marketer's instinct</span>
+          <h4>Hype-agency marketers</h4>
+          <p>Hooks, distribution and testing. The film doesn't end at delivery. It ends when people have seen it.</p>
+          <div class="gives"><span>Hooks</span><span>Distribution</span><span>Testing</span><span>Reach</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PATH ============ -->
+<section class="path" id="start" data-scene-name="SC 08 — HOW TO START">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:0">
+      <span class="tag">How to start</span>
+      <h2 class="display h-lg" data-split>Start with a sprint.<br>Stay for the <span class="pill-word p-blue">world.</span></h2>
+      <p class="lede">Most brands begin with one launch, move to a monthly rhythm, then build a world their audience recognises in every film.</p>
+    </div>
+    <div class="path__row">
+      <div class="path__card path__card--a" data-reveal>
+        <span class="mono">Step 1 · Fixed package</span>
+        <h4>Launch Sprint<br>or Hero Film</h4>
+        <p>One film, every cutdown and a launch-day push. Low risk, fast proof.</p>
+        <div class="foot"><span>2–4 weeks</span><span>50% to start</span></div>
+      </div>
+      <span class="path__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      <div class="path__card" data-reveal>
+        <span class="mono">Step 2 · Monthly</span>
+        <h4>Visibility<br>Retainer</h4>
+        <p>A steady drumbeat of short-form films, tested hooks and a monthly report.</p>
+        <div class="foot"><span>Min. 3 months</span><span>Billed in advance</span></div>
+      </div>
+      <span class="path__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      <div class="path__card path__card--b" data-reveal>
+        <span class="mono">Step 3 · Build once</span>
+        <h4>Brand<br>World</h4>
+        <p>Your character or universe lives in our pipeline and stars in every film after.</p>
+        <div class="foot"><span>Build fee</span><span>Reuse included</span></div>
+      </div>
+    </div>
+    <div class="principles" data-reveal>
+      <div><b>Named packages</b>Fixed scopes. Custom quotes only above the top tier.</div>
+      <div><b>Revisions in writing</b>Clear rounds in every package. No endless loops.</div>
+      <div><b>Priced on craft</b>Never on compute minutes or seconds generated.</div>
+      <div><b>Disclosed by default</b>We label AI content and track platform rules.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOUNDING ============ -->
+<section class="founding" data-scene-name="SC 09 — FOUNDING SEATS">
+  <div class="wrap">
+    <div class="founding__box">
+      <div>
+        <span class="tag" style="background:rgba(255,255,255,.35);border-color:rgba(11,10,9,.15)"><i class="dot" style="background:#0b0a09;box-shadow:0 0 0 4px rgba(11,10,9,.15)"></i>Now casting</span>
+        <h2 class="display h-lg" style="margin-top:20px" data-split>Three founding seats.</h2>
+        <div class="seats"><span class="seat">1<small>OPEN</small></span><span class="seat">2<small>OPEN</small></span><span class="seat open">3<small style="color:#0b0a09">OPEN</small></span></div>
+        <p>We're opening a small number of founding Launch Sprints at a launch rate. In return, we get to tell the story of your launch as a case study.</p>
+        <a class="btn" href="#contact" data-magnetic style="margin-top:12px"><span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Claim a seat</a>
+      </div>
+      <svg class="slate" id="slate" viewBox="0 -40 500 460" aria-label="Clapperboard: click to clap" role="img" data-cursor="Clap">
+        <defs>
+          <pattern id="stripes" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="32" height="64" fill="#f2ece1"/><rect x="32" width="32" height="64" fill="#0b0a09"/></pattern>
+        </defs>
+        <g class="slate__top">
+          <rect x="14" y="58" width="472" height="56" rx="8" fill="url(#stripes)" stroke="#0b0a09" stroke-width="4"/>
+        </g>
+        <rect x="14" y="118" width="472" height="44" rx="6" fill="url(#stripes)" stroke="#0b0a09" stroke-width="4"/>
+        <circle cx="34" cy="122" r="10" fill="#0b0a09"/><circle cx="34" cy="122" r="4" fill="#D3141F"/>
+        <rect x="14" y="162" width="472" height="246" rx="10" fill="#0b0a09"/>
+        <g fill="none" stroke="rgba(242,236,225,.35)" stroke-width="2"><path d="M30 222H470M30 286H470M30 350H470M250 222V350"/></g>
+        <text x="34" y="200" fill="#D3141F" font-size="15" letter-spacing="2">PROD.</text>
+        <text x="110" y="202" fill="#f2ece1" font-size="22" font-weight="700" letter-spacing="1">YOUR LAUNCH</text>
+        <text x="34" y="246" fill="rgba(242,236,225,.55)" font-size="13" letter-spacing="2">SCENE</text>
+        <text x="34" y="276" fill="#f2ece1" font-size="28" font-weight="700">01</text>
+        <text x="266" y="246" fill="rgba(242,236,225,.55)" font-size="13" letter-spacing="2">TAKE</text>
+        <text x="266" y="276" fill="#f2ece1" font-size="28" font-weight="700" id="slateTake">01</text>
+        <text x="34" y="310" fill="rgba(242,236,225,.55)" font-size="13" letter-spacing="2">DIRECTOR</text>
+        <text x="34" y="338" fill="#f2ece1" font-size="20" font-weight="700">FACTION 42</text>
+        <text x="266" y="310" fill="rgba(242,236,225,.55)" font-size="13" letter-spacing="2">ROLL</text>
+        <text x="266" y="338" fill="#D3141F" font-size="20" font-weight="700">A42</text>
+        <text x="34" y="388" fill="rgba(242,236,225,.55)" font-size="12" letter-spacing="2">HUMAN VISION · MACHINE SCALE</text>
+        <text x="466" y="388" fill="#D3141F" font-size="12" text-anchor="end" letter-spacing="2" id="slateTc">00:00:00:00</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GREENLIGHT ============ -->
+<section class="greenlight" id="greenlight" data-theme="dark" data-scene-name="SC 10 — 42 GREENLIGHT">
+  <div class="wrap">
+    <div class="gl-hero" data-cursor="Play">
+      <div data-scene="theater" data-video="media/props/alligator2" data-hud="42 GREENLIGHT · PITCH FILM"></div>
+      <div class="gl-hero__copy">
+        <span class="gl-logo"><span data-logo="mark"></span><b>Greenlight</b></span>
+        <h2 class="display h-lg" style="margin-top:18px" data-split>Scripts don't get greenlit. Films do.</h2>
+      </div>
+    </div>
+
+    <div class="gl-quote">
+      <p data-reveal>A producer skims a hundred scripts. <span class="serif">They watch</span> a two-minute film.</p>
+      <div data-reveal>
+        <p class="lede" style="font-size:18px;letter-spacing:0;line-height:1.5;margin-bottom:26px">42 Greenlight turns a script into a pitch film, so emerging directors and writers can win the meeting. Each quarter a small cohort is selected on story strength and market fit, and every cohort ends at Greenlight Day, a screening for invited producers, studio executives and OTT buyers.</p>
+        <a class="btn btn--amber" href="#contact" data-magnetic><span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Apply for the next cohort</a>
+      </div>
+    </div>
+
+    <div class="tickets">
+      <div class="ticket">
+        <div class="ticket__top"><span class="mono">Admit one · Tier I</span><span class="mono">№ 042-01</span></div>
+        <h4>Spark</h4><span class="len">60–90 SEC CONCEPT TRAILER</span>
+        <div class="ticket__perf"></div>
+        <ul><li>Concept trailer</li><li>Key art</li><li>One-page pitch</li></ul>
+        <p class="best"><b>Best for:</b> testing whether an idea lands.</p>
+        <div class="barcode"></div>
+      </div>
+      <div class="ticket ticket--feat">
+        <div class="ticket__top"><span class="mono">Admit one · Tier II</span><span class="mono">№ 042-02</span></div>
+        <h4>Pitch</h4><span class="len">3–5 MIN SIZZLE OR TEASER</span>
+        <div class="ticket__perf"></div>
+        <ul><li>Sizzle or teaser</li><li>Pitch deck &amp; look book</li><li>Director's vision piece</li></ul>
+        <p class="best"><b>Best for:</b> meetings with producers and platforms.</p>
+        <div class="barcode"></div>
+      </div>
+      <div class="ticket">
+        <div class="ticket__top"><span class="mono">Admit one · Tier III</span><span class="mono">№ 042-03</span></div>
+        <h4>Pilot</h4><span class="len">10–20 MIN SHORT OR PILOT</span>
+        <div class="ticket__perf"></div>
+        <ul><li>Full short film or pilot episode</li><li>The complete Pitch kit</li><li>Festival-ready master</li></ul>
+        <p class="best"><b>Best for:</b> series pitches and festival runs.</p>
+        <div class="barcode"></div>
+      </div>
+    </div>
+
+    <div class="cohort">
+      <div>
+        <span class="tag tag--dark">The cohort model</span>
+        <h3 class="display h-md" style="margin:22px 0 30px" data-split>Small cohorts.<br>Real <span class="pill-word p-yellow">producers.</span></h3>
+        <div class="cohort__steps">
+          <div><p style="margin:0"><b>Apply each quarter</b><span>Our panel picks 6–10 scripts on story strength and market fit.</span></p></div>
+          <div><p style="margin:0"><b>Develop and shoot</b><span>Script breakdown, visual development, production and pitch packaging.</span></p></div>
+          <div><p style="margin:0"><b>Greenlight Day</b><span>A curated screening for invited producers, studio executives and OTT buyers.</span></p></div>
+          <div><p style="margin:0"><b>Your story stays yours</b><span>Writers keep their script and story rights. Standout projects can trade fee for backend points.</span></p></div>
+        </div>
+      </div>
+      <div class="flywheel" id="flywheel">
+        <svg viewBox="0 0 400 400" aria-hidden="true">
+          <circle cx="200" cy="200" r="150" fill="none" stroke="rgba(242,236,225,.12)" stroke-width="1"/>
+          <circle class="orbit" cx="200" cy="200" r="150" fill="none" stroke="#D3141F" stroke-width="2"/>
+          <circle cx="200" cy="200" r="150" fill="none" stroke="#D3141F" stroke-width="3" stroke-linecap="round" id="fwArc" stroke-dasharray="942" stroke-dashoffset="942" transform="rotate(-90 200 200)"/>
+          <circle r="7" fill="#D3141F" id="fwDot"><animateMotion dur="9s" repeatCount="indefinite" path="M200 50 A150 150 0 1 1 199.9 50"/></circle>
+        </svg>
+        <div class="fw-node hot" style="left:50%;top:12.5%"><b>Brand clients pay</b><span>Retainers and hero films fund the studio</span></div>
+        <div class="fw-node" style="left:87.5%;top:50%"><b>Greenlight cohorts</b><span>Pitch films, screened at Greenlight Day</span></div>
+        <div class="fw-node" style="left:50%;top:87.5%"><b>Showreel &amp; producers</b><span>Standout films build the reel and network</span></div>
+        <div class="fw-node" style="left:12.5%;top:50%"><b>Marketing makes it seen</b><span>Every film turns into reach and new leads</span></div>
+        <div class="fw-center"><div><b>Owned IP<br>compounds</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" data-scene-name="SC 11 — QUESTIONS">
+  <div class="wrap faq__grid">
+    <div>
+      <span class="tag">Questions</span>
+      <h2 class="display h-md" style="margin-top:20px" data-split>Before you call <span class="pill-word p-green">action.</span></h2>
+      <p class="lede" style="margin-top:22px">Straight answers about AI, rights and how we work. Still curious? We'll walk you through a breakdown on a call.</p>
+    </div>
+    <div class="faq__list" id="faq">
+      <div class="qa open"><button aria-expanded="true">Is this "AI video"? <span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="qa__a"><div><p>Yes, openly. AI is our camera, not our author. Directors write, board and direct every film; our engineers run the pipeline that renders it; our marketers get it seen. You get the speed of machines with the taste of filmmakers.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">How fast can we go live? <span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="qa__a"><div><p>A Launch Sprint runs two to four weeks from brief to launch day, including the hero film, cutdowns and ad variants. Retainer content ships on a monthly plan agreed up front.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Will our character or product stay consistent? <span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="qa__a"><div><p>That's the point of a Brand World. We train your character, product or visual style into our own pipeline once, and it stays on-model in every film after that.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Who owns what? <span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="qa__a"><div><p>Output licensing is spelled out in every contract. Writers keep their script and story rights. The studio keeps its pipeline, tools and trained models.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can you use a real person's face or voice? <span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="qa__a"><div><p>For client work, only with that person's written consent. Founder Studio is built with the founder's own consent and likeness. Our fan and concept films are clearly labelled as unofficial AI tributes and are never used to sell a product.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Do you label AI content? <span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="qa__a"><div><p>Yes. We disclose by default and track platform and ad-regulator rules on labelling AI content, so your campaign doesn't get pulled.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">How does pricing work? <span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="qa__a"><div><p>Fixed, named packages priced on the value and craft involved, never per generated second. Projects start with a 50% deposit; retainers are billed monthly in advance. Revision rounds are written into every package.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Film player">
+  <button class="lightbox__close" id="lbClose" aria-label="Close player"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <div class="lightbox__frame" id="lbFrame"></div>
+</div>
+
+<!-- ============ CTA + FOOTER ============ -->
+<section class="cta" id="contact" data-theme="dark" data-scene-name="SC 12 — ROLL CAMERA">
+  <div class="cta__glow"></div>
+  <div class="wrap" style="position:relative">
+    <div class="cta__title">
+      <span class="tag tag--dark"><i class="dot"></i>Booking new productions</span>
+      <h2 class="display" style="margin-top:28px" data-split>Roll<br><span class="pill-word">camera.</span></h2>
+    </div>
+    <p class="cta__sub">Tell us what you're launching. We'll come back with a treatment, a package and a date.</p>
+    <div class="cta__btns">
+      <a class="btn btn--amber" href="mailto:hello@faction42.studio?subject=New%20production" data-magnetic><span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Book a call</a>
+      <a class="btn btn--light" href="mailto:greenlight@faction42.studio?subject=Greenlight%20application" data-magnetic><span class="btn__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Apply to Greenlight</a>
+    </div>
+
+    <footer class="footer">
+      <div>
+        <a href="#top" class="logo" style="color:var(--stock)"><span data-logo="h"></span></a>
+        <p>An AI film studio run by filmmakers. We direct. The machines shoot. You get seen.</p>
+      </div>
+      <div><h6>Studio</h6><ul><li><a href="#services">Hero Film</a></li><li><a href="#services">Visibility Retainer</a></li><li><a href="#services">Brand World</a></li><li><a href="#services">Founder Studio</a></li><li><a href="#services">Launch Sprint</a></li></ul></div>
+      <div><h6>42 Greenlight</h6><ul><li><a href="#greenlight">Spark</a></li><li><a href="#greenlight">Pitch</a></li><li><a href="#greenlight">Pilot</a></li><li><a href="#greenlight">Greenlight Day</a></li></ul></div>
+      <div><h6>Follow the cut</h6><ul><li><a class="soc" href="https://www.instagram.com/faction42_studio/" target="_blank" rel="noopener"><span class="sico sico--instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span>Instagram</a></li><li><a class="soc" href="https://www.youtube.com/@Faction42" target="_blank" rel="noopener"><span class="sico sico--youtube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>YouTube</a></li><li><a class="soc" href="#"><span class="sico sico--linkedin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>LinkedIn</a></li><li><a href="mailto:hello@faction42.studio">hello@faction42.studio</a></li></ul></div>
+    </footer>
+    <div class="wordmark" aria-hidden="true">FACTION<span>42</span></div>
+    <div class="legal"><span>© 2026 Faction 42. Human vision. Machine scale.</span><span>AI-generated content is disclosed by default.</span></div>
+  </div>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/logo.js"></script>
+<script src="js/mascot.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

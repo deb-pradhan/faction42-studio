@@ -1,0 +1,13 @@
+Prop clips in site/media/props/ — public example outputs from fal.ai model pages, downloaded 2026-11-29.
+These are NOT Faction 42 work. Replace with your own generations before launch, or confirm fal's terms allow reuse.
+
+alligator2.mp4  <-  https://fal.ai/models/blackforestlabs/flux-3-max/text-to-video  (https://v3b.fal.media/files/b/0ab07e08/IZk47J0LwwCQv7_QjN1vK_alligator.mp4)
+seed25us.mp4  <-  https://fal.ai/models/bytedance/seedance-2.5/us/text-to-video  (https://v3b.fal.media/files/b/0aaafefb/l2i1V5sd8V78AEJaBlcmJ_video.mp4)
+station.mp4  <-  https://fal.ai/models/fal-ai/kling-video/v2.6/pro/text-to-video  (https://v3b.fal.media/files/b/0a84ab71/8hPbLs7n59WhWY-BN69yX_output.mp4)
+k4a.mp4  <-  https://fal.ai/models/kling/v4/text-to-video  (https://v3b.fal.media/files/b/0aac4496/QzdMSy4uSKyFfMjtU65MA_clip_text.mp4)
+detective.mp4  <-  https://fal.ai/models/kling/v4/text-to-video  (https://v3b.fal.media/files/b/0aaf4704/pTFQGVveVhnY2AGJjrfy-_output.mp4)
+potter.mp4  <-  https://fal.ai/models/fal-ai/kling-video/v2.1/master/text-to-video  (https://v3.fal.media/files/lion/0wTlhR7GCXFI-_BZXGy99_output.mp4)
+k3i2v.mp4  <-  https://fal.ai/models/fal-ai/kling-video/v3/pro/image-to-video  (https://v3b.fal.media/files/b/0a9270c0/M0OE5-o3n7Pj85CWWpGt2_output.mp4)
+gemini.mp4  <-  https://fal.ai/models/google/gemini-omni-flash/v1.2/text-to-video  (https://v3b.fal.media/files/b/0ab147ac/lUl5oukwISBKnZ4a9P1na_91a8875fb34641f68bfa8ad23ed5ab5f.mp4)
+alligator1.mp4  <-  https://fal.ai/models/blackforestlabs/flux-3-max/text-to-video  (https://v3b.fal.media/files/b/0aad95e5/Yk8T8_MXiLBhuphmPfeqR_alligator.mp4)
+whale.mp4  <-  https://fal.ai/models/fal-ai/veo3.1/lite  (https://v3b.fal.media/files/b/0a94683f/r4vLtNmFDi_qpglfEX_q9_0a7258527ac84509a0997639765f5c79.mp4)

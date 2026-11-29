@@ -1,0 +1,5 @@
+# Raw source downloads (large) — regenerate with _raw/process.sh
+_raw/*
+!_raw/process.sh
+.DS_Store
+.claude/settings.local.json
