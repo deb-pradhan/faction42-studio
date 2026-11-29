@@ -1,0 +1,23 @@
+:root{--ink:#070707;--paper:#f4f4f2;--red:#D3141F;--mid:#6b6b6b;--line:rgba(7,7,7,.12)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px clamp(16px,4vw,48px);border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(244,244,242,.92);backdrop-filter:blur(10px);z-index:5}
+.top .f42{height:38px;width:auto}.top .f42-wrap{display:inline-flex}
+.top .back{font-weight:600;font-size:15px;text-decoration:none;padding:10px 16px;border-radius:99px;background:var(--ink);color:var(--paper);transition:background .3s}
+.top .back:hover{background:var(--red)}
+main{max-width:780px;margin:0 auto;padding:64px clamp(16px,4vw,24px) 80px}
+.eyebrow{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+h1{font-weight:800;font-size:clamp(40px,7vw,72px);line-height:.92;letter-spacing:-.05em;text-transform:uppercase;margin:14px 0 18px}
+.meta{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--mid);letter-spacing:.03em;text-transform:uppercase;margin-bottom:36px}
+.lead{font-size:20px;line-height:1.55;color:#333;margin-bottom:36px}
+h2{font-weight:800;font-size:clamp(22px,3vw,28px);letter-spacing:-.03em;margin:48px 0 10px;padding-top:24px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 6px;letter-spacing:-.01em}
+p,li{color:#2a2a2a}ul{padding-left:20px}li{margin:6px 0}
+.toc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:0 0 20px}
+.toc ol{margin:6px 0 0;padding-left:20px;columns:2;column-gap:28px;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:700}
+.cta{display:inline-block;background:var(--red);color:var(--paper);padding:14px 22px;border-radius:99px;font-weight:700;text-decoration:none}
+footer{border-top:1px solid var(--line);padding:28px clamp(16px,4vw,48px);display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;font-size:14px;color:var(--mid)}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+@media (max-width:640px){.toc ol{columns:1}}

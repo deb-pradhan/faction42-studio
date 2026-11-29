@@ -352,11 +352,12 @@
   const io = new IntersectionObserver((entries) => {
     entries.forEach(({ target: v, isIntersecting }) => {
       if (isIntersecting) {
+        if (v.dataset.poster && !v.poster) v.poster = v.dataset.poster;
         if (!v.src && v.dataset.src) { v.src = v.dataset.src; }
         if (!reduce) v.play().catch(() => {});
       } else if (!v.paused) v.pause();
     });
-  }, { rootMargin: '200px 0px' });
+  }, { rootMargin: '600px 0px' });
   vids.forEach((v) => io.observe(v));
 
   /* ---------- Lightbox (YouTube, privacy-enhanced) ---------- */

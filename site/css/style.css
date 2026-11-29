@@ -1230,3 +1230,10 @@ body { font-size: 18px; line-height: 1.55; letter-spacing: -0.005em; }
 .nav__cta { transition: background .3s, color .3s, transform .35s cubic-bezier(.22,1,.36,1); }
 .nav__cta:hover { transform: translateY(-1px); }
 @media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } .btn:hover .btn__icon svg { animation: none; } }
+.legal__nav { display: flex; gap: 18px; flex-wrap: wrap; }
+.legal__nav a { color: rgba(244,244,242,.6); transition: color .3s; }
+.legal__nav a:hover { color: var(--red-ink); }
+.footer__where { font-size: 13px !important; color: rgba(244,244,242,.42) !important; }
+.skip { position: fixed; left: 16px; top: -60px; z-index: 300; padding: 10px 16px; border-radius: 99px; background: var(--red); color: var(--stock); font-weight: 700; transition: top .2s; }
+.skip:focus { top: 16px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }

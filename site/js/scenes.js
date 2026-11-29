@@ -198,7 +198,7 @@
       el.style.inset = '0';
       // Optional video prop over the drawn scene (scene stays as fallback/poster underlay)
       const v = el.dataset.video;
-      const video = v ? `<video class="vid" data-src="${v}.mp4" poster="${v}.jpg" muted loop playsinline></video>` : '';
+      const video = v ? `<video class="vid" aria-hidden="true" preload="none" data-src="${v}.mp4" data-poster="${v}.jpg" muted loop playsinline></video>` : '';
       el.innerHTML = scenes[type]() + video + hud(el.dataset.hud);
       el.dataset.rendered = '1';
     });
