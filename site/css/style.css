@@ -1215,3 +1215,18 @@ body { font-size: 18px; line-height: 1.55; letter-spacing: -0.005em; }
   .founding__box { grid-template-columns: 1fr; }
   .slate { max-width: 360px; margin: 10px auto 0; }
 }
+
+/* Buttons v2 — calm, precise hover: fill wipe, 2px lift, arrow slides through */
+.btn { transition: transform .35s cubic-bezier(.22,1,.36,1), color .35s, box-shadow .35s; }
+.btn::before { transition: transform .45s cubic-bezier(.22,1,.36,1); }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -12px rgba(7,7,7,.45); }
+.btn:active { transform: translateY(0); transition-duration: .1s; }
+.btn__icon { overflow: hidden; position: relative; transition: background .35s, color .35s; }
+.btn:hover .btn__icon { transform: none; }
+.btn__icon svg { transition: transform .45s cubic-bezier(.22,1,.36,1); }
+.btn:hover .btn__icon svg { animation: arrowThrough .5s cubic-bezier(.22,1,.36,1); }
+@keyframes arrowThrough { 0% { transform: translateX(0); } 45% { transform: translateX(140%); } 46% { transform: translateX(-140%); } 100% { transform: translateX(0); } }
+.btn--ghost:hover { box-shadow: none; }
+.nav__cta { transition: background .3s, color .3s, transform .35s cubic-bezier(.22,1,.36,1); }
+.nav__cta:hover { transform: translateY(-1px); }
+@media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } .btn:hover .btn__icon svg { animation: none; } }

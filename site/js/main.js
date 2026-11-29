@@ -258,16 +258,7 @@
     });
   }
 
-  /* ---------- Magnetic buttons ---------- */
-  if (matchMedia('(hover: hover)').matches && hasGsap) {
-    $$('[data-magnetic]').forEach((el) => {
-      el.addEventListener('mousemove', (e) => {
-        const r = el.getBoundingClientRect();
-        gsap.to(el, { x: (e.clientX - r.left - r.width / 2) * 0.25, y: (e.clientY - r.top - r.height / 2) * 0.35, duration: 0.5, ease: 'power3.out' });
-      });
-      el.addEventListener('mouseleave', () => gsap.to(el, { x: 0, y: 0, duration: 0.8, ease: 'elastic.out(1, .4)' }));
-    });
-  }
+  /* Buttons: no magnetic pull (kept calm and on-brand; see CSS) */
 
   /* ---------- Reel tilt ---------- */
   if (matchMedia('(hover: hover)').matches) {
