@@ -3,3 +3,4 @@ _raw/*
 !_raw/process.sh
 .DS_Store
 .claude/settings.local.json
+._*
